@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\bin\Debug\net9.0\Homeworkk.exe
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\bin\Debug\net9.0\Homeworkk.deps.json
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\bin\Debug\net9.0\Homeworkk.runtimeconfig.json
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\bin\Debug\net9.0\Homeworkk.dll
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\bin\Debug\net9.0\Homeworkk.pdb
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\obj\Debug\net9.0\Homeworkk.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\obj\Debug\net9.0\Homeworkk.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\obj\Debug\net9.0\Homeworkk.AssemblyInfo.cs
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\obj\Debug\net9.0\Homeworkk.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\obj\Debug\net9.0\Homeworkk.dll
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\obj\Debug\net9.0\refint\Homeworkk.dll
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\obj\Debug\net9.0\Homeworkk.pdb
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\obj\Debug\net9.0\Homeworkk.genruntimeconfig.cache
+C:\Users\user\Desktop\c#Januar\day3classwork\Homeworkk\obj\Debug\net9.0\ref\Homeworkk.dll
